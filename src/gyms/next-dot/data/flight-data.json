@@ -1,0 +1,434 @@
+{
+  "destinations": [
+    {
+      "id": "proxima-b",
+      "name": "Proxima Centauri b",
+      "tagline": "The closest thing to home",
+      "distance": "4.24 light-years",
+      "transitYears": 6.2,
+      "transitDays": 3,
+      "climate": "Temperate",
+      "gravity": "1.1g",
+      "baseFare": 847000,
+      "fuelNote": "1,223 years of oil",
+      "colors": {
+        "primary": "#dc2626",
+        "secondary": "#ea580c",
+        "accent": "#f87171"
+      },
+      "description": "Humanity's first exoplanetary colony. Crimson skies, tidally locked, with established settlements on the eternal twilight belt.",
+      "population": "234,000",
+      "avgTemp": "-39°C",
+      "orbitalPeriod": "11 days",
+      "mass": "1.27× Earth",
+      "atmosphere": "0.85 atm",
+      "oxygen": "19%",
+      "radiation": "Moderate",
+      "water": "Abundant",
+      "features": [
+        "Spectacular auroras visible nightly",
+        "James Powderly was the first colonist", 
+        "Three-day work weeks due to low solar activity"
+      ]
+    },
+    {
+      "id": "trappist-1e",
+      "name": "TRAPPIST-1e",
+      "tagline": "The goldilocks world",
+      "distance": "40 light-years",
+      "transitYears": 42,
+      "transitDays": 8,
+      "climate": "Temperate",
+      "gravity": "0.9g",
+      "baseFare": 1200000,
+      "fuelNote": "189B tanker trucks",
+      "colors": {
+        "primary": "#059669",
+        "secondary": "#10b981",
+        "accent": "#34d399"
+      },
+      "description": "Perfect Earth-like conditions in the habitable zone. Lush forests, vast oceans, and breathable atmosphere make this humanity's second home.",
+      "population": "89,000",
+      "avgTemp": "18°C",
+      "orbitalPeriod": "6.1 days",
+      "mass": "0.77× Earth",
+      "atmosphere": "1.02 atm",
+      "oxygen": "21%",
+      "radiation": "Low",
+      "water": "Oceans cover 71%",
+      "features": [
+        "Earth-like day/night cycle",
+        "Native ecosystem with Earth-compatible species",
+        "Natural weather patterns and seasons"
+      ]
+    },
+    {
+      "id": "kepler-442b",
+      "name": "Kepler-442b",
+      "tagline": "Where giants walked",
+      "distance": "1,206 light-years",
+      "transitYears": 1206,
+      "transitDays": 28,
+      "climate": "Temperate",
+      "gravity": "1.6g",
+      "baseFare": 3800000,
+      "fuelNote": "887% of fossil fuels",
+      "colors": {
+        "primary": "#7c2d12",
+        "secondary": "#ea580c",
+        "accent": "#fb923c"
+      },
+      "description": "A massive super-Earth where ancient giants once roamed. Archaeological sites and extreme gravity make this a world for the adventurous.",
+      "population": "0 (Coming Soon)",
+      "avgTemp": "-89°C",
+      "orbitalPeriod": "112 days",
+      "mass": "2.3× Earth",
+      "atmosphere": "Dense",
+      "oxygen": "Unknown",
+      "radiation": "High",
+      "water": "Frozen polar caps",
+      "features": [
+        "Evidence of ancient megafauna",
+        "Extreme gravity conditions",
+        "Rich archaeological sites"
+      ]
+    },
+    {
+      "id": "kepler-452b",
+      "name": "Kepler-452b",
+      "tagline": "Earth's older cousin",
+      "distance": "1,402 light-years",
+      "transitYears": 1402,
+      "transitDays": 35,
+      "climate": "Temperate",
+      "gravity": "1.2g",
+      "baseFare": 4100000,
+      "fuelNote": "Circle Earth 95M times",
+      "colors": {
+        "primary": "#065f46",
+        "secondary": "#059669",
+        "accent": "#10b981"
+      },
+      "description": "Earth's older cousin with 1.4 billion years more evolution. Ancient ecosystems and mature planetary systems await exploration.",
+      "population": "0 (Coming Soon)",
+      "avgTemp": "22°C",
+      "orbitalPeriod": "385 days",
+      "mass": "5× Earth",
+      "atmosphere": "Thick",
+      "oxygen": "Unknown",
+      "radiation": "Moderate",
+      "water": "Ancient oceans",
+      "features": [
+        "1.4 billion years older than Earth",
+        "Mature planetary ecosystem",
+        "Potential for ancient life forms"
+      ]
+    },
+    {
+      "id": "lhs-1140b",
+      "name": "LHS 1140 b",
+      "tagline": "The ocean world",
+      "distance": "48 light-years",
+      "transitYears": 48,
+      "transitDays": 9,
+      "climate": "Oceanic",
+      "gravity": "1.4g",
+      "baseFare": 1400000,
+      "fuelNote": "18.9M supertankers",
+      "colors": {
+        "primary": "#0891b2",
+        "secondary": "#06b6d4",
+        "accent": "#22d3ee"
+      },
+      "description": "A water world with vast oceans and floating cities. Marine agriculture and underwater mining drive the economy of this aquatic paradise.",
+      "population": "67,000",
+      "avgTemp": "12°C",
+      "orbitalPeriod": "25 days",
+      "mass": "6.6× Earth",
+      "atmosphere": "1.15 atm",
+      "oxygen": "20%",
+      "radiation": "Low",
+      "water": "Global ocean 95% coverage",
+      "features": [
+        "Floating cities and underwater habitats",
+        "Rich marine ecosystem",
+        "Tidal energy powers all settlements"
+      ]
+    },
+    {
+      "id": "gliese-667cc",
+      "name": "Gliese 667 Cc",
+      "tagline": "Red light district",
+      "distance": "23.6 light-years",
+      "transitYears": 23.6,
+      "transitDays": 5,
+      "climate": "Temperate",
+      "gravity": "1.3g",
+      "baseFare": 980000,
+      "fuelNote": "Circle Earth 95M times",
+      "colors": {
+        "primary": "#dc2626",
+        "secondary": "#f97316",
+        "accent": "#fb923c"
+      },
+      "description": "Bathed in the red light of three suns, this world offers unique triple-star sunsets and a thriving arts community inspired by the crimson landscape.",
+      "population": "112,000",
+      "avgTemp": "8°C",
+      "orbitalPeriod": "28 days",
+      "mass": "3.8× Earth",
+      "atmosphere": "0.88 atm",
+      "oxygen": "17%",
+      "radiation": "Moderate",
+      "water": "Rivers and lakes",
+      "features": [
+        "Triple star system with spectacular sunsets",
+        "Bhaumik Mistry engineered the kinetic light sculptures",
+        "Red-tinted landscapes and architecture"
+      ]
+    },
+    {
+      "id": "k2-18b",
+      "name": "K2-18b",
+      "tagline": "Beneath alien clouds",
+      "distance": "134 light-years",
+      "transitYears": 134,
+      "transitDays": 14,
+      "climate": "Sub-Neptune",
+      "gravity": "2.7g",
+      "baseFare": 2600000,
+      "fuelNote": "1,223 years production",
+      "colors": {
+        "primary": "#6366f1",
+        "secondary": "#8b5cf6",
+        "accent": "#a78bfa"
+      },
+      "description": "A mysterious sub-Neptune world shrouded in alien clouds. Atmospheric research stations study the unique chemistry of this distant world.",
+      "population": "0 (Research stations only)",
+      "avgTemp": "-73°C",
+      "orbitalPeriod": "33 days",
+      "mass": "2.3× Earth",
+      "atmosphere": "Dense hydrogen-rich",
+      "oxygen": "Trace amounts",
+      "radiation": "High",
+      "water": "Water vapor in atmosphere",
+      "features": [
+        "Dense atmospheric layers",
+        "Unique atmospheric chemistry",
+        "Potential for atmospheric mining"
+      ]
+    },
+    {
+      "id": "ross-128b",
+      "name": "Ross 128 b",
+      "tagline": "The quiet neighbor",
+      "distance": "11 light-years",
+      "transitYears": 11,
+      "transitDays": 3,
+      "climate": "Temperate",
+      "gravity": "1.0g",
+      "baseFare": 890000,
+      "fuelNote": "Safe family world",
+      "colors": {
+        "primary": "#3b82f6",
+        "secondary": "#60a5fa",
+        "accent": "#93c5fd"
+      },
+      "description": "A peaceful world orbiting a quiet red dwarf. Stable climate and low radiation make it ideal for families and long-term settlement.",
+      "population": "156,000",
+      "avgTemp": "2°C",
+      "orbitalPeriod": "9.9 days",
+      "mass": "1.35× Earth",
+      "atmosphere": "0.92 atm",
+      "oxygen": "18%",
+      "radiation": "Very Low",
+      "water": "Polar ice caps and rivers",
+      "features": [
+        "Extremely stable star with minimal flares",
+        "Family-friendly communities",
+        "Low crime rates and peaceful society"
+      ]
+    },
+    {
+      "id": "toi-700d",
+      "name": "TOI-700 d",
+      "tagline": "Tidal symphony",
+      "distance": "101 light-years",
+      "transitYears": 101,
+      "transitDays": 14,
+      "climate": "Temperate",
+      "gravity": "1.1g",
+      "baseFare": 2300000,
+      "fuelNote": "Twilight belt energy",
+      "colors": {
+        "primary": "#0d9488",
+        "secondary": "#14b8a6",
+        "accent": "#2dd4bf"
+      },
+      "description": "A tidally locked world where eternal twilight creates unique energy opportunities. The boundary between day and night offers perfect conditions for settlement.",
+      "population": "0 (Coming Soon)",
+      "avgTemp": "-45°C (twilight zone)",
+      "orbitalPeriod": "37 days",
+      "mass": "1.1× Earth",
+      "atmosphere": "0.85 atm",
+      "oxygen": "Unknown",
+      "radiation": "Moderate",
+      "water": "Suspected subsurface",
+      "features": [
+        "Eternal twilight zone",
+        "Tidal energy potential",
+        "Unique day/night boundary"
+      ]
+    },
+    {
+      "id": "wolf-1061c",
+      "name": "Wolf 1061c",
+      "tagline": "Rocky horizons",
+      "distance": "13.8 light-years",
+      "transitYears": 13.8,
+      "transitDays": 4,
+      "climate": "Rocky",
+      "gravity": "1.8g",
+      "baseFare": 920000,
+      "fuelNote": "Mining operations",
+      "colors": {
+        "primary": "#a16207",
+        "secondary": "#d97706",
+        "accent": "#f59e0b"
+      },
+      "description": "A rocky mining world rich in rare minerals. Industrial settlements and mining operations offer lucrative opportunities for skilled workers.",
+      "population": "145,000",
+      "avgTemp": "-12°C",
+      "orbitalPeriod": "17.9 days",
+      "mass": "4.3× Earth",
+      "atmosphere": "0.78 atm",
+      "oxygen": "16%",
+      "radiation": "Moderate",
+      "water": "Underground aquifers",
+      "features": [
+        "Rich deposits of rare earth elements",
+        "Tara Raj pioneered the deep-core mining technique",
+        "High-paying industrial jobs"
+      ]
+    },
+    {
+      "id": "kepler-1649c",
+      "name": "Kepler-1649c",
+      "tagline": "The mirror world",
+      "distance": "300 light-years",
+      "transitYears": 300,
+      "transitDays": 21,
+      "climate": "Temperate",
+      "gravity": "0.95g",
+      "baseFare": 3200000,
+      "fuelNote": "Mirror Earth energy",
+      "colors": {
+        "primary": "#1e40af",
+        "secondary": "#3b82f6",
+        "accent": "#60a5fa"
+      },
+      "description": "A near-perfect Earth analog discovered by Kepler. Similar size, temperature, and orbital characteristics make this humanity's best backup plan.",
+      "population": "0 (Coming Soon)",
+      "avgTemp": "5°C",
+      "orbitalPeriod": "19.5 days",
+      "mass": "1.06× Earth",
+      "atmosphere": "Earth-like",
+      "oxygen": "Likely 20%+",
+      "radiation": "Low",
+      "water": "Surface oceans likely",
+      "features": [
+        "Most Earth-like planet discovered",
+        "Perfect habitable zone location",
+        "Potential for existing life"
+      ]
+    },
+    {
+      "id": "teegarden-b",
+      "name": "Teegarden's Star b",
+      "tagline": "The twin suns",
+      "distance": "12.5 light-years",
+      "transitYears": 12.5,
+      "transitDays": 3,
+      "climate": "Temperate",
+      "gravity": "1.05g",
+      "baseFare": 905000,
+      "fuelNote": "Binary star power",
+      "colors": {
+        "primary": "#7c3aed",
+        "secondary": "#8b5cf6",
+        "accent": "#a78bfa"
+      },
+      "description": "A world of dual sunrises and binary star energy. Advanced solar collection technology and unique astronomical phenomena make this a scientist's paradise.",
+      "population": "78,000",
+      "avgTemp": "15°C",
+      "orbitalPeriod": "4.9 days",
+      "mass": "1.05× Earth",
+      "atmosphere": "0.96 atm",
+      "oxygen": "19%",
+      "radiation": "Low",
+      "water": "Abundant freshwater",
+      "features": [
+        "Binary star system with dual sunrises",
+        "Elan Dekel built the first binary star observatory",
+        "Leading astronomical research facilities"
+      ]
+    }
+  ],
+  "carriers": [
+    {
+      "id": "it",
+      "name": "Infinity Transits",
+      "code": "IT",
+      "rating": 4.9,
+      "arrivalRate": 99.9
+    },
+    {
+      "id": "cv",
+      "name": "Cosmos Voyager",
+      "code": "CV",
+      "rating": 4.9,
+      "arrivalRate": 99.8
+    },
+    {
+      "id": "sx",
+      "name": "Starlight Express",
+      "code": "SX",
+      "rating": 4.8,
+      "arrivalRate": 99.7
+    },
+    {
+      "id": "sp",
+      "name": "Stellar Pathways",
+      "code": "SP",
+      "rating": 4.8,
+      "arrivalRate": 99.7
+    },
+    {
+      "id": "hf",
+      "name": "Horizon Fleet",
+      "code": "HF",
+      "rating": 4.7,
+      "arrivalRate": 99.6
+    },
+    {
+      "id": "vt",
+      "name": "Void Transit",
+      "code": "VT",
+      "rating": 4.6,
+      "arrivalRate": 99.5
+    },
+    {
+      "id": "ds",
+      "name": "DeepSpace Lines",
+      "code": "DS",
+      "rating": 4.5,
+      "arrivalRate": 99.4
+    },
+    {
+      "id": "cr",
+      "name": "Celestial Routes",
+      "code": "CR",
+      "rating": 4.4,
+      "arrivalRate": 99.3
+    }
+  ]
+}
