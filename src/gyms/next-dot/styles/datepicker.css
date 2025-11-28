@@ -1,0 +1,252 @@
+/* Custom DatePicker styles to match space theme */
+
+.custom-datepicker-wrapper {
+  position: relative;
+  z-index: 999999;
+}
+
+.datepicker-input {
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M14 2H12V1C12 0.4 11.6 0 11 0S10 0.4 10 1V2H6V1C6 0.4 5.6 0 5 0S4 0.4 4 1V2H2C0.9 2 0 2.9 0 4V14C0 15.1 0.9 16 2 16H14C15.1 16 16 15.1 16 14V4C16 2.9 15.1 2 14 2ZM14 14H2V6H14V14Z' fill='%2306b6d4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 3rem;
+  cursor: pointer;
+}
+
+/* DatePicker Calendar Styles */
+.custom-datepicker-popper {
+  z-index: 999999 !important;
+}
+
+.react-datepicker-popper {
+  z-index: 999999 !important;
+}
+
+.react-datepicker-wrapper {
+  position: relative;
+}
+
+.react-datepicker {
+  z-index: 999999 !important;
+}
+
+.custom-datepicker-calendar {
+  background: var(--panel-bg-strong) !important;
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(99, 102, 241, 0.3) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(99, 102, 241, 0.2) !important;
+  font-family: 'Barlow', sans-serif !important;
+  color: var(--star-white) !important;
+  z-index: 999999 !important;
+}
+
+/* Header */
+.react-datepicker__header {
+  background: rgba(10, 14, 26, 0.8) !important;
+  border-bottom: 1px solid rgba(99, 102, 241, 0.3) !important;
+  border-radius: 16px 16px 0 0 !important;
+  padding: 1rem !important;
+}
+
+.react-datepicker__current-month {
+  color: var(--accent-cyan) !important;
+  font-family: 'Orbitron', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 1.1rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* Navigation arrows */
+.react-datepicker__navigation {
+  background: linear-gradient(135deg, var(--nebula-purple), var(--accent-cyan)) !important;
+  border: none !important;
+  border-radius: 6px !important;
+  width: 32px !important;
+  height: 32px !important;
+  top: 1rem !important;
+}
+
+.react-datepicker__navigation:hover {
+  background: linear-gradient(135deg, var(--accent-cyan), var(--nebula-purple)) !important;
+  transform: scale(1.1) !important;
+}
+
+.react-datepicker__navigation--previous {
+  left: 1rem !important;
+}
+
+.react-datepicker__navigation--next {
+  right: 1rem !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: white !important;
+  border-width: 2px 2px 0 0 !important;
+}
+
+/* Day names */
+.react-datepicker__day-names {
+  margin-bottom: 0.5rem !important;
+}
+
+.react-datepicker__day-name {
+  color: rgba(248, 250, 252, 0.6) !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  width: 2.5rem !important;
+  line-height: 2rem !important;
+}
+
+/* Week */
+.react-datepicker__week {
+  display: flex !important;
+  justify-content: space-around !important;
+}
+
+/* Days */
+.react-datepicker__day {
+  color: var(--star-white) !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  width: 2.5rem !important;
+  height: 2.5rem !important;
+  line-height: 2.5rem !important;
+  margin: 0.1rem !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.react-datepicker__day:hover {
+  background: rgba(99, 102, 241, 0.3) !important;
+  color: white !important;
+  transform: scale(1.1) !important;
+}
+
+.react-datepicker__day--selected {
+  background: linear-gradient(135deg, var(--nebula-purple), var(--accent-cyan)) !important;
+  color: white !important;
+  font-weight: 700 !important;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.5) !important;
+}
+
+.react-datepicker__day--selected:hover {
+  background: linear-gradient(135deg, var(--accent-cyan), var(--nebula-purple)) !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background: rgba(6, 182, 212, 0.2) !important;
+  color: var(--accent-cyan) !important;
+}
+
+.react-datepicker__day--today {
+  background: rgba(6, 182, 212, 0.2) !important;
+  color: var(--accent-cyan) !important;
+  font-weight: 600 !important;
+}
+
+.react-datepicker__day--disabled {
+  color: rgba(248, 250, 252, 0.3) !important;
+  cursor: not-allowed !important;
+}
+
+.react-datepicker__day--disabled:hover {
+  background: transparent !important;
+  transform: none !important;
+}
+
+.react-datepicker__day--outside-month {
+  color: rgba(248, 250, 252, 0.3) !important;
+}
+
+/* Month container */
+.react-datepicker__month-container {
+  background: transparent !important;
+}
+
+.react-datepicker__month {
+  padding: 1rem !important;
+  background: transparent !important;
+}
+
+/* Triangle (remove it) */
+.react-datepicker__triangle {
+  display: none !important;
+}
+
+/* Custom scrollbar for year dropdown */
+.react-datepicker__year-dropdown,
+.react-datepicker__month-dropdown {
+  background: var(--panel-bg-strong) !important;
+  border: 2px solid rgba(99, 102, 241, 0.3) !important;
+  border-radius: 12px !important;
+  color: var(--star-white) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(20px) !important;
+  max-height: 200px !important;
+  overflow-y: auto !important;
+}
+
+.react-datepicker__year-dropdown--scrollable {
+  max-height: 200px !important;
+  overflow-y: auto !important;
+}
+
+.react-datepicker__year-option,
+.react-datepicker__month-option {
+  color: var(--star-white) !important;
+  padding: 0.5rem 1rem !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.react-datepicker__year-option:hover,
+.react-datepicker__month-option:hover {
+  background: rgba(99, 102, 241, 0.3) !important;
+  color: var(--accent-cyan) !important;
+}
+
+.react-datepicker__year-option--selected_year,
+.react-datepicker__month-option--selected_month {
+  background: linear-gradient(135deg, var(--nebula-purple), var(--accent-cyan)) !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+/* Custom scrollbar styling for year dropdown */
+.react-datepicker__year-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.react-datepicker__year-dropdown::-webkit-scrollbar-track {
+  background: rgba(10, 14, 26, 0.3);
+  border-radius: 3px;
+}
+
+.react-datepicker__year-dropdown::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, var(--nebula-purple), var(--accent-cyan));
+  border-radius: 3px;
+}
+
+.react-datepicker__year-dropdown::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, var(--accent-cyan), var(--nebula-purple));
+}
+
+/* Animation for calendar appearance */
+.custom-datepicker-calendar {
+  animation: fadeInScale 0.2s ease-out;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
