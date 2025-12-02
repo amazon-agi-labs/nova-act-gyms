@@ -1,0 +1,269 @@
+/* Homepage specific styles for NextDot Travels */
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8rem 2rem 4rem;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 900px;
+  animation: fadeInUp 1.2s ease-out;
+}
+
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  animation: fadeInUp 1.2s ease-out 0.2s backwards;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: rgba(248, 250, 252, 0.8);
+  font-weight: 300;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+  animation: fadeInUp 1.2s ease-out 0.4s backwards;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  animation: fadeInUp 1.2s ease-out 0.6s backwards;
+}
+
+.hero-cta {
+  padding: 1.25rem 3rem;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  letter-spacing: 0.03em;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  text-decoration: none;
+}
+
+.hero-cta.btn-primary {
+  background: linear-gradient(135deg, var(--nebula-purple), var(--cosmic-blue));
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+}
+
+.hero-cta.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(99, 102, 241, 0.5);
+}
+
+.hero-cta.btn-secondary {
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(10px);
+  color: white;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.hero-cta.btn-secondary:hover {
+  background: rgba(30, 41, 59, 0.8);
+  border-color: var(--nebula-purple);
+}
+
+.trust-banner {
+  margin-top: 4rem;
+  padding: 2rem;
+  background: rgba(17, 24, 39, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 12px;
+  animation: fadeInUp 1.2s ease-out 0.8s backwards;
+}
+
+.trust-banner p {
+  color: rgba(248, 250, 252, 0.7);
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Destinations Section */
+.destinations {
+  padding: 6rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-header h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.section-header p {
+  font-size: 1.2rem;
+  color: rgba(248, 250, 252, 0.6);
+  font-weight: 300;
+}
+
+/* Destination Cards */
+.dest-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.dest-name {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--star-white);
+  margin-bottom: 0.25rem;
+}
+
+.dest-tagline {
+  font-size: 0.9rem;
+  color: var(--accent-cyan);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.dest-price {
+  text-align: right;
+}
+
+.price-label {
+  font-size: 0.75rem;
+  color: rgba(248, 250, 252, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.price-amount {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--star-white);
+}
+
+.dest-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(10, 14, 26, 0.5);
+  border-radius: 8px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: rgba(248, 250, 252, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1rem;
+  color: var(--star-white);
+  font-weight: 500;
+}
+
+.dest-highlight {
+  color: rgba(248, 250, 252, 0.7);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.dest-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fuel-note {
+  font-size: 0.75rem;
+  color: rgba(248, 250, 252, 0.4);
+  font-style: italic;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scroll-indicator svg {
+  width: 30px;
+  height: 30px;
+  stroke: var(--accent-cyan);
+  opacity: 0.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* D
+estination card button fixes */
+.dest-footer .btn {
+  width: 70%;
+  max-width: 200px;
+}
+
+.dest-footer .btn-disabled {
+  width: 70%;
+  max-width: 200px;
+}
+
+
+/* Coming Soon Card Styles */
+.coming-soon-card {
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.coming-soon-card:hover {
+  opacity: 1;
+  transform: translateY(-5px);
+}

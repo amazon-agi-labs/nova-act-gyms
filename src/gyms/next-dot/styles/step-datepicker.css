@@ -1,0 +1,260 @@
+/* Step Date Picker - Year → Month → Date flow */
+
+.step-datepicker-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.selected-date-display {
+  background: var(--panel-bg);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  color: var(--accent-cyan);
+  text-align: center;
+  font-family: 'Orbitron', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.selected-date-display:hover {
+  background: rgba(99, 102, 241, 0.1);
+  border-color: var(--accent-cyan);
+  transform: translateY(-1px);
+}
+
+.change-date-hint {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(248, 250, 252, 0.6);
+  margin-top: 0.5rem;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+}
+
+.step-datepicker-inline {
+  background: var(--panel-bg-strong);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(99, 102, 241, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 0 20px rgba(99, 102, 241, 0.2);
+  width: 100%;
+  max-width: 500px;
+  overflow: hidden;
+}
+
+/* Responsive positioning adjustments */
+@media (max-width: 768px) {
+  .step-datepicker-popup {
+    width: 90vw;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Handle right edge overflow */
+.step-datepicker-popup {
+  right: auto;
+}
+
+.step-datepicker-wrapper:has(.step-datepicker-popup) {
+  position: relative;
+}
+
+/* Adjust for small screens or when near viewport edges */
+@media (max-width: 480px) {
+  .step-datepicker-popup {
+    width: 95vw;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.step-datepicker-content {
+  padding: 2rem;
+}
+
+.step-datepicker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.step-datepicker-header h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.year-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.year-nav-btn {
+  background: rgba(10, 14, 26, 0.6);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 8px;
+  color: var(--accent-cyan);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.year-nav-btn:hover:not(:disabled) {
+  background: rgba(99, 102, 241, 0.2);
+  border-color: var(--accent-cyan);
+  transform: scale(1.05);
+}
+
+.year-nav-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.year-pagination {
+  text-align: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.page-info {
+  color: rgba(248, 250, 252, 0.6);
+  font-size: 0.85rem;
+}
+
+.step-datepicker-back {
+  background: none;
+  border: none;
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.step-datepicker-back:hover {
+  background: rgba(6, 182, 212, 0.1);
+  color: var(--star-white);
+}
+
+.step-datepicker-grid {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.year-grid {
+  grid-template-columns: repeat(5, 1fr);
+  min-height: 180px;
+}
+
+.month-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.date-grid {
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.step-datepicker-item {
+  background: rgba(10, 14, 26, 0.6);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 8px;
+  color: var(--star-white);
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-datepicker-item:hover {
+  background: rgba(99, 102, 241, 0.2);
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+  transform: scale(1.02);
+}
+
+.step-datepicker-item.selected {
+  background: linear-gradient(135deg, var(--nebula-purple), var(--accent-cyan));
+  border-color: var(--nebula-purple);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+}
+
+.step-datepicker-item.selected:hover {
+  background: linear-gradient(135deg, var(--accent-cyan), var(--nebula-purple));
+  transform: scale(1.02);
+}
+
+.step-datepicker-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.step-datepicker-weekday {
+  color: rgba(248, 250, 252, 0.6);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+.date-item.other-month {
+  color: rgba(248, 250, 252, 0.3);
+}
+
+.date-item.disabled {
+  color: rgba(248, 250, 252, 0.2);
+  cursor: not-allowed;
+  background: rgba(10, 14, 26, 0.3);
+}
+
+.date-item.disabled:hover {
+  background: rgba(10, 14, 26, 0.3);
+  transform: none;
+  border-color: rgba(99, 102, 241, 0.2);
+  color: rgba(248, 250, 252, 0.2);
+}
+
+
+
+/* Animation */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

@@ -1,0 +1,229 @@
+/* Gym Home Page Styles */
+
+.gym-home-page {
+  min-height: 100vh;
+  padding-top: 0;
+  background: linear-gradient(135deg, #000000 0%, #0a0a0a 50%, #111111 100%);
+  position: relative;
+}
+
+.gym-home-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(255, 107, 0, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(0, 150, 255, 0.12) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.gym-hero {
+  padding: 100px 20px 40px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.gym-title {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ff6b00 0%, #ffa500 50%, #00d4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 0 40px rgba(255, 107, 0, 0.3);
+}
+
+.gym-subtitle {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+  font-weight: 300;
+}
+
+.gym-experiences {
+  padding: 20px 20px 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+  background: linear-gradient(135deg, #ff6b00 0%, #ffa500 50%, #00d4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.terms-notice {
+  text-align: center;
+  margin-top: 40px;
+  padding: 0;
+}
+
+.terms-link {
+  color: rgba(248, 250, 252, 0.5);
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+}
+
+.terms-link:hover {
+  color: rgba(248, 250, 252, 0.8);
+  text-decoration: underline;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.experience-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 30px 25px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  position: relative;
+  overflow: hidden;
+}
+
+.experience-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 107, 0, 0.1) 0%, rgba(0, 212, 255, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.experience-card:hover::before {
+  opacity: 1;
+}
+
+.experience-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 165, 0, 0.6);
+  box-shadow: 0 15px 50px rgba(255, 107, 0, 0.3), 0 5px 20px rgba(0, 212, 255, 0.2);
+}
+
+.experience-card.coming-soon {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.experience-card.coming-soon::before {
+  display: none;
+}
+
+.experience-card.coming-soon:hover {
+  transform: none;
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: none;
+}
+
+.experience-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.experience-logo {
+  font-family: 'Orbitron', 'Exo 2', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: -10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 2px;
+}
+
+.experience-subtitle {
+  font-family: 'Orbitron', 'Exo 2', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 300;
+  margin-bottom: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.experience-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.experience-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.experience-cta {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ff6b00;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.experience-card:hover .experience-cta {
+  color: #ffa500;
+  text-shadow: 0 0 10px rgba(255, 107, 0, 0.5);
+}
+
+.experience-cta.disabled {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .gym-title {
+    font-size: 2.5rem;
+  }
+
+  .gym-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-card {
+    padding: 30px 20px;
+  }
+}
